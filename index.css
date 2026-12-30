@@ -1,0 +1,123 @@
+/*!****************************!*\
+  !*** css ./src/styles.css ***!
+  \****************************/
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #141414;
+  color: #f4f1ea;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+header, nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+  background-color: #1c1c1c;
+  border-bottom: 1px solid #333;
+}
+
+nav button {
+  background-color: transparent;
+  color: #f4f1ea;
+  border: 1px solid #d4af37;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: #d4af37;
+  color: #141414;
+}
+
+/* Main Page Container */
+#content {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Images (Home & Menu) */
+#content img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Typography & Paragraphs */
+h1, h2 {
+  color: #d4af37;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.2rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-top: 28px;
+}
+
+p {
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+  color: #e0dcd3;
+}
+
+/* Menu & About Cards */
+.menu-section,
+.about-section {
+  width: 100%;
+}
+
+.menu-card,
+.review-card {
+  background-color: #1f1f1f;
+  border: 1px solid #333;
+  border-left: 4px solid #d4af37;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.menu-card h3 {
+  color: #ffffff;
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.menu-card p,
+.review-card p:last-child {
+  margin-bottom: 0;
+}
+
+.review-card p:first-child {
+  font-style: italic;
+}
+
+.review-card p:last-child {
+  color: #d4af37;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/*# sourceMappingURL=index.css.map*/
